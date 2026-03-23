@@ -2,11 +2,6 @@
 __pycache__/
 *.py[cod]
 
-# 虚拟环境
-venv/
-env/
-.venv/
-
 # 敏感信息
 .env
 *.key

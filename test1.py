@@ -4,15 +4,15 @@ import matplotlib.pyplot as plt
 
 # 1️⃣ 准备一个“极小语料”（你可以自己改）
 sentences = [
-    ["king", "queen", "man", "woman"],
-    ["dog", "cat", "animal"],
-    ["car", "bus", "train"],
-    ["king", "man", "royal"],
-    ["queen", "woman", "royal"],
-    ["dog", "bark"],
-    ["cat", "meow"],
+    ["dog", "bark", "pet"],
+    ["cat", "meow", "pet"],
     ["dog", "cat", "pet"],
-
+    ["dog", "animal", "loyal"],
+    ["cat", "animal", "cute"],
+    ["lion", "animal", "wild"],
+    ["tiger", "animal", "wild"],
+    ["car", "drive", "road"],
+    ["bus", "drive", "road"],
 ]
 
 
